@@ -1,0 +1,21 @@
+{
+  "raw_55": {
+    "n_train_samples": 44,
+    "recon_mae_ghz": 0.4022,
+    "feasibility": 1.0,
+    "diversity_std_mm": 2.4615,
+    "train_time_s": 1.2
+  },
+  "augmented_275": {
+    "n_train_samples": 220,
+    "recon_mae_ghz": 0.0856,
+    "feasibility": 1.0,
+    "diversity_std_mm": 3.0306,
+    "train_time_s": 8.1
+  },
+  "delta_augmented_vs_raw": {
+    "recon_mae_delta_ghz": -0.3166,
+    "feasibility_delta": 0.0,
+    "interpretation": "Negative delta_mae = augmentation improves reconstruction accuracy. Positive = augmentation hurts."
+  }
+}

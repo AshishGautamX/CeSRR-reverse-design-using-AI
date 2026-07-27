@@ -1,0 +1,148 @@
+{
+  "name": "AL",
+  "records": [
+    {
+      "round_idx": 0,
+      "n_oracle_queries": 0,
+      "n_labelled": 20,
+      "feasibility_rate": 1.0,
+      "extra": {
+        "model": "PI-cVAE",
+        "use_soft_physics": true,
+        "use_hard_projection": true,
+        "feasibility_rate": 1.0,
+        "geometry_diversity_std": 2.114625930786133
+      }
+    },
+    {
+      "round_idx": 1,
+      "n_oracle_queries": 5,
+      "n_labelled": 25,
+      "feasibility_rate": 1.0,
+      "extra": {
+        "model": "PI-cVAE",
+        "use_soft_physics": true,
+        "use_hard_projection": true,
+        "feasibility_rate": 1.0,
+        "geometry_diversity_std": 6.766281604766846
+      }
+    },
+    {
+      "round_idx": 2,
+      "n_oracle_queries": 10,
+      "n_labelled": 30,
+      "feasibility_rate": 1.0,
+      "extra": {
+        "model": "PI-cVAE",
+        "use_soft_physics": true,
+        "use_hard_projection": true,
+        "feasibility_rate": 1.0,
+        "geometry_diversity_std": 8.008980751037598
+      }
+    },
+    {
+      "round_idx": 3,
+      "n_oracle_queries": 15,
+      "n_labelled": 35,
+      "feasibility_rate": 1.0,
+      "extra": {
+        "model": "PI-cVAE",
+        "use_soft_physics": true,
+        "use_hard_projection": true,
+        "feasibility_rate": 1.0,
+        "geometry_diversity_std": 7.5046868324279785
+      }
+    },
+    {
+      "round_idx": 4,
+      "n_oracle_queries": 20,
+      "n_labelled": 40,
+      "feasibility_rate": 1.0,
+      "extra": {
+        "model": "PI-cVAE",
+        "use_soft_physics": true,
+        "use_hard_projection": true,
+        "feasibility_rate": 1.0,
+        "geometry_diversity_std": 10.16387939453125
+      }
+    },
+    {
+      "round_idx": 5,
+      "n_oracle_queries": 25,
+      "n_labelled": 45,
+      "feasibility_rate": 1.0,
+      "extra": {
+        "model": "PI-cVAE",
+        "use_soft_physics": true,
+        "use_hard_projection": true,
+        "feasibility_rate": 1.0,
+        "geometry_diversity_std": 9.024349212646484
+      }
+    },
+    {
+      "round_idx": 6,
+      "n_oracle_queries": 30,
+      "n_labelled": 50,
+      "feasibility_rate": 1.0,
+      "extra": {
+        "model": "PI-cVAE",
+        "use_soft_physics": true,
+        "use_hard_projection": true,
+        "feasibility_rate": 1.0,
+        "geometry_diversity_std": 8.981663703918457
+      }
+    },
+    {
+      "round_idx": 7,
+      "n_oracle_queries": 35,
+      "n_labelled": 55,
+      "feasibility_rate": 1.0,
+      "extra": {
+        "model": "PI-cVAE",
+        "use_soft_physics": true,
+        "use_hard_projection": true,
+        "feasibility_rate": 1.0,
+        "geometry_diversity_std": 7.873196125030518
+      }
+    },
+    {
+      "round_idx": 8,
+      "n_oracle_queries": 40,
+      "n_labelled": 60,
+      "feasibility_rate": 1.0,
+      "extra": {
+        "model": "PI-cVAE",
+        "use_soft_physics": true,
+        "use_hard_projection": true,
+        "feasibility_rate": 1.0,
+        "geometry_diversity_std": 8.24154281616211
+      }
+    },
+    {
+      "round_idx": 9,
+      "n_oracle_queries": 45,
+      "n_labelled": 65,
+      "feasibility_rate": 1.0,
+      "extra": {
+        "model": "PI-cVAE",
+        "use_soft_physics": true,
+        "use_hard_projection": true,
+        "feasibility_rate": 1.0,
+        "geometry_diversity_std": 7.95441198348999
+      }
+    },
+    {
+      "round_idx": 10,
+      "n_oracle_queries": 50,
+      "n_labelled": 70,
+      "feasibility_rate": 1.0,
+      "extra": {
+        "model": "PI-cVAE",
+        "use_soft_physics": true,
+        "use_hard_projection": true,
+        "feasibility_rate": 1.0,
+        "geometry_diversity_std": 10.083304405212402
+      }
+    }
+  ]
+}

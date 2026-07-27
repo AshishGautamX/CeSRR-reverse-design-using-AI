@@ -1,0 +1,14 @@
+{
+  "model": "GP_Matern",
+  "N": 11,
+  "MAE_GHz": 0.0398,
+  "RMSE_GHz": 0.0505,
+  "R2": 0.9997,
+  "MaxError_GHz": 0.0926,
+  "cv_R2_mean": 0.9769,
+  "cv_R2_std": 0.0443,
+  "cv_MAE_mean": 0.1184,
+  "cv_MAE_std": 0.1187,
+  "n_folds": 5,
+  "n_samples": 55
+}

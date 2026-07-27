@@ -1,0 +1,74 @@
+[
+  {
+    "model": "B1_GP_Matern",
+    "N": 11,
+    "MAE_GHz": 0.0398,
+    "RMSE_GHz": 0.0505,
+    "R2": 0.9997,
+    "MaxError_GHz": 0.0926,
+    "runtime_s": 0.7
+  },
+  {
+    "model": "B2_RIGID",
+    "N": 11,
+    "MAE_GHz": 0.124,
+    "RMSE_GHz": 0.1513,
+    "R2": 0.9975,
+    "MaxError_GHz": 0.278,
+    "feasibility_rate_mcmc": 1.0,
+    "reconstruction_mae_ghz": 0.4191,
+    "geometry_diversity_std": 17.72833496874204,
+    "runtime_s": 70.8
+  },
+  {
+    "model": "B3_Tandem_MLP",
+    "feasibility_rate": 0.0,
+    "reconstruction_mae_ghz": 0.1617,
+    "mean_geometry_MAE_mm": 7.225304833096687,
+    "geometry_diversity_std": 0.0,
+    "runtime_s": 5.6
+  },
+  {
+    "model": "B4_cVAE_noPhysics",
+    "feasibility_rate": 1.0,
+    "geometry_diversity_std": 2.848891019821167,
+    "runtime_s": 5.4,
+    "reconstruction_mae_ghz": 0.0414
+  },
+  {
+    "model": "M1_MF_GP",
+    "N": 11,
+    "MAE_GHz": 0.0433,
+    "RMSE_GHz": 0.0623,
+    "R2": 0.9996,
+    "MaxError_GHz": 0.158,
+    "runtime_s": 2.4
+  },
+  {
+    "model": "M2_PIcVAE_soft",
+    "use_soft_physics": true,
+    "use_hard_projection": false,
+    "feasibility_rate": 1.0,
+    "geometry_diversity_std": 3.034684181213379,
+    "runtime_s": 6.8,
+    "reconstruction_mae_ghz": 0.0856
+  },
+  {
+    "model": "M3_PIcVAE_hard",
+    "use_soft_physics": true,
+    "use_hard_projection": true,
+    "feasibility_rate": 1.0,
+    "geometry_diversity_std": 3.034684181213379,
+    "runtime_s": 8.2,
+    "reconstruction_mae_ghz": 0.0856
+  },
+  {
+    "model": "M4_M3_MF",
+    "use_soft_physics": true,
+    "use_hard_projection": true,
+    "feasibility_rate": 1.0,
+    "geometry_diversity_std": 5.1383256912231445,
+    "runtime_s": 7.7,
+    "reconstruction_mae_ghz": 1.6865
+  }
+]

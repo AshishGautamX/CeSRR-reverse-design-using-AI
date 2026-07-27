@@ -1,0 +1,89 @@
+{
+  "B4_cVAE_noPhysics": {
+    "model": "B4_cVAE_noPhysics",
+    "recon_mae_mean": 0.056,
+    "recon_mae_std": 0.0102,
+    "feasibility_indist_mean": 0.9342,
+    "feasibility_indist_std": 0.0548,
+    "feasibility_boundary_mean": 0.885,
+    "feasibility_boundary_std": 0.0846,
+    "n_seeds": 5,
+    "per_seed": [
+      {
+        "seed": 42,
+        "recon_mae_ghz": 0.0473,
+        "feasibility_indist": 0.98,
+        "feasibility_boundary": 0.975
+      },
+      {
+        "seed": 43,
+        "recon_mae_ghz": 0.0541,
+        "feasibility_indist": 0.9927,
+        "feasibility_boundary": 0.975
+      },
+      {
+        "seed": 44,
+        "recon_mae_ghz": 0.0754,
+        "feasibility_indist": 0.9491,
+        "feasibility_boundary": 0.875
+      },
+      {
+        "seed": 45,
+        "recon_mae_ghz": 0.0554,
+        "feasibility_indist": 0.8418,
+        "feasibility_boundary": 0.85
+      },
+      {
+        "seed": 46,
+        "recon_mae_ghz": 0.0477,
+        "feasibility_indist": 0.9073,
+        "feasibility_boundary": 0.75
+      }
+    ]
+  },
+  "M3_PIcVAE_hard": {
+    "model": "M3_PIcVAE_hard",
+    "recon_mae_mean": 0.0755,
+    "recon_mae_std": 0.0184,
+    "feasibility_indist_mean": 1.0,
+    "feasibility_indist_std": 0.0,
+    "feasibility_boundary_mean": 1.0,
+    "feasibility_boundary_std": 0.0,
+    "n_seeds": 5,
+    "per_seed": [
+      {
+        "seed": 42,
+        "recon_mae_ghz": 0.1041,
+        "feasibility_indist": 1.0,
+        "feasibility_boundary": 1.0
+      },
+      {
+        "seed": 43,
+        "recon_mae_ghz": 0.0668,
+        "feasibility_indist": 1.0,
+        "feasibility_boundary": 1.0
+      },
+      {
+        "seed": 44,
+        "recon_mae_ghz": 0.0884,
+        "feasibility_indist": 1.0,
+        "feasibility_boundary": 1.0
+      },
+      {
+        "seed": 45,
+        "recon_mae_ghz": 0.0659,
+        "feasibility_indist": 1.0,
+        "feasibility_boundary": 1.0
+      },
+      {
+        "seed": 46,
+        "recon_mae_ghz": 0.0522,
+        "feasibility_indist": 1.0,
+        "feasibility_boundary": 1.0
+      }
+    ]
+  },
+  "accuracy_cost_of_physics_constraints_ghz": 0.0195,
+  "boundary_feasibility_gain_M3_over_B4": 0.115,
+  "interpretation": "A positive boundary_feasibility_gain confirms that physics constraints provide safety benefits beyond in-distribution test sets, justifying the reconstruction MAE cost."
+}
